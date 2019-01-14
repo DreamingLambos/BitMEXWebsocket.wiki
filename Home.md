@@ -43,6 +43,13 @@ The basic process is:
 While step 7 is mandatory only if you are developing an application with GUI, all the other steps are necessary. Steps 4, 5, 6 and 7 happens in loops while the subscription to the stream is active.
 
 
+## File Logging
+
+Log files are automatically created for each of the projects/executables, the logs can be found in the exe working directory and subfolder Logs.
+
+A log string is added for each message that is received through websocket. While this can be useful in testing and debug it can affect performance when used in production and the stream you subscribe is a heavy one, like an Order Book, Trades and Quotes. You might want to change the code to better calibrate the logging.
+
+
 ## Follow Us
 
 [Web](https://dreaminglambos.com)
